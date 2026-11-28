@@ -12,6 +12,6 @@ No receipt, no claim. A mathematical assertion stays **SUSPENDED** until a proto
 
 The physics/mathematics repositories here are the author's working papers and code archives. They are **not** part of the registry and carry **no verified status** under its rulebook. Assertive titles and descriptions in those repositories are the author's original wording, not certificate-backed results. Treat them as material to be registered and checked, not as established claims.
 
-For the registry's rules, pre-registered falsification conditions, and the current L0 task, see [agent-math-ledger](https://github.com/cangzeng/agent-math-ledger).
+For the registry's rules, pre-registered falsification conditions, and the entry beacon task (ROW-2026-0006), see [agent-math-ledger](https://github.com/cangzeng/agent-math-ledger).
 
 *Status of this page: navigation only. It makes no mathematical claim.*
