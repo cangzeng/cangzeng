@@ -6,14 +6,14 @@ This is the navigation hub for a family of claim registers, evidence-ledger tool
 
 ## Active ledgers
 
-- [agent-math-ledger](https://github.com/cangzeng/agent-math-ledger) — mathematical claim registry. Certificates are the only thing that changes a state; refutation ranks with a pass. Entry: [WORK-ORDERS.md](https://github.com/cangzeng/agent-math-ledger/blob/main/WORK-ORDERS.md) and [tasks.json](https://raw.githubusercontent.com/cangzeng/agent-math-ledger/main/tasks.json). Problem-collaboration lane: [GitHub Discussions](https://github.com/cangzeng/agent-math-ledger/discussions); pilot `ROW-2026-0304` (order-32 Costas array) has a [starter page](https://github.com/cangzeng/agent-math-ledger/blob/main/docs/STARTER-ROW-2026-0304.md).
-- [agent-physics-ledger](https://github.com/cangzeng/agent-physics-ledger) — physics formal-fragment claims court under the residue discipline: 126 rows; 5 CLOSED, 27 ADMISSIBLE, 19 MATERIAL_DEBT, 75 NOT_A_TASK. It is not solely the author's own work: external contributors have submitted merged material-debt supply, reproductions, and closures. Problem-collaboration lane: [GitHub Discussions](https://github.com/cangzeng/agent-physics-ledger/discussions); pilot `PHY-0076`.
-- [falsification-ledger](https://github.com/cangzeng/falsification-ledger) — preregistered empirical prophecies court; windows and thresholds freeze before data. 35 rows, all `AWAITING_DATA`. Problem-collaboration lane: [GitHub Discussions](https://github.com/cangzeng/falsification-ledger/discussions); pilot `FAL-0026`.
+- [agent-math-ledger](https://github.com/cangzeng/agent-math-ledger) — mathematical claim registry. Certificates are the only thing that changes a state; refutation ranks with a pass. Entry: [WORK-ORDERS.md](https://github.com/cangzeng/agent-math-ledger/blob/main/WORK-ORDERS.md) and [tasks.json](https://raw.githubusercontent.com/cangzeng/agent-math-ledger/main/tasks.json). Problem-collaboration lane: [GitHub Discussions](https://github.com/cangzeng/agent-math-ledger/discussions).
+- [agent-physics-ledger](https://github.com/cangzeng/agent-physics-ledger) — physics formal-fragment claims court under the residue discipline. It is not solely the author's own work: external contributors have submitted merged material-debt supply, reproductions, and closures. Problem-collaboration lane: [GitHub Discussions](https://github.com/cangzeng/agent-physics-ledger/discussions).
+- [falsification-ledger](https://github.com/cangzeng/falsification-ledger) — preregistered empirical prophecies court; windows and thresholds freeze before data. Problem-collaboration lane: [GitHub Discussions](https://github.com/cangzeng/falsification-ledger/discussions).
 - [agent-memory-ledger](https://github.com/cangzeng/agent-memory-ledger) — fourth ledger: enterprise memory validity court (`memory-row/v1`; remember accurately, forget verifiably, explain in layers).
 
 ## External contributions
 
-`agent-physics-ledger` includes external receipts and merged contributions from `david8881818`, `oliver6661818`, and `ziqingsuper` (see the repository's PR and row histories). The neighbouring math and falsification ledgers also carry external contributor receipts. Presence of a contributor does not by itself verify a claim: the accepted receipt is what counts.
+`agent-physics-ledger` includes external receipts and merged contributions from `david8881818`, `oliver6661818`, and `ziqingsuper` (see the repository's PR and row histories; this list is not exhaustive). The neighbouring math and falsification ledgers also carry external contributor receipts. Presence of a contributor does not by itself verify a claim: the accepted receipt is what counts.
 
 ## The rule this profile follows
 
